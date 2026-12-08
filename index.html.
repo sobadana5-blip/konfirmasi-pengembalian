@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajukan Pengembalian</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eaf3ff;
+  color: #102d68;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px 22px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.logo {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin-bottom: 12px;
+}
+
+p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #229ED9;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="logo">✈️</div>
+
+  <h2>Ajukan Pengembalian</h2>
+
+  <p>
+    Untuk melanjutkan, silakan buka
+    bot Telegram melalui tombol berikut.
+  </p>
+
+  <button onclick="window.open('https://t.me/Ajukanpengembalian_bot','_blank')">
+    BUKA BOT TELEGRAM
+  </button>
+
+</div>
+
+</body>
+</html>
